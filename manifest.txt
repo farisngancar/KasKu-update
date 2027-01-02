@@ -1,1 +1,1 @@
-KASKU~51~1.49~KASKU-1.49.gz~46~Menu bawah rata dan nama bulan Hijriah diperbaiki~
+KASKU~52~1.50~KASKU-1.50.gz~46~Pembaruan sistem Android dipasang dari dalam aplikasi~KASKU-1.50.apk
