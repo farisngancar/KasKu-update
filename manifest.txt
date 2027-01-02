@@ -1,1 +1,1 @@
-KASKU~47~1.46~KASKU-1.46.gz~46~Rincian transaksi lebih ringkas dan rapi~
+KASKU~48~1.47~KASKU-1.47.gz~46~Fitur lengkap: syariah, usaha, kas bersama, PDF, widget, tema gelap~KASKU-1.47.apk
