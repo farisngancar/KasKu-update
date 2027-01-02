@@ -1,1 +1,1 @@
-KASKU~50~1.48~KASKU-1.48.gz~46~Catat otomatis dari notifikasi bank, bagikan, suara; belajar dari koreksi~KASKU-1.48.apk
+KASKU~51~1.49~KASKU-1.49.gz~46~Menu bawah rata dan nama bulan Hijriah diperbaiki~
