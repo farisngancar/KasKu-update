@@ -1,1 +1,1 @@
-KASKU~52~1.50~KASKU-1.50.gz~46~Pembaruan sistem Android dipasang dari dalam aplikasi~KASKU-1.50.apk
+KASKU~53~1.51~KASKU-1.51.gz~46~Batalkan transaksi lewat chat~
